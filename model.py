@@ -2,6 +2,8 @@ import torch
 import torch.nn as nn
 import math 
 
+#Input Embeddings turns words into numbers 
+
 class InputEmbeddings(nn.Module): 
 
     def __init__(self, d_model:int, vocab_size: int): 
@@ -12,6 +14,8 @@ class InputEmbeddings(nn.Module):
 
     def forward(self, x): 
         return self.embedding(x) * math.sqrt(self.d_model)
+
+#Keep track of order of words 
 
 class PositionalEncoding(nn.Module): 
     def __init__(self, d_model:int, seq_len:int, dropout:float) -> None: 
@@ -51,3 +55,6 @@ class LayerNormalization(nn.Module):
 
 
     print("hello")
+
+
+    print("Shiv's line")
