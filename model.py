@@ -48,3 +48,6 @@ class LayerNormalization(nn.Module):
 
     def forward(self, x): 
         mean=x.mean(dim=-1, keepdim=True)
+
+
+    print("hello")
